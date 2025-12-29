@@ -1,0 +1,17 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+.env
+
+# Node
+frontend/node_modules/
+frontend/build/
+
+# Generated files
+generated_music/
+*.mid
+
+# OS
+Thumbs.db
+.DS_Store
